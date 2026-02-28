@@ -1,0 +1,15 @@
+/target
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs/temp
+*.log
+*.tmp
